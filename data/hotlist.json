@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 13:52",
+  "updatedAt": "2026-12-28 23:37",
   "snapshotDate": "2026-12-28",
   "sources": [
     "微博",
@@ -10,240 +10,240 @@
   "items": [
     {
       "rank": 1,
-      "title": "美国打击古巴",
+      "title": "山姆499元羊毛大衣被抢断货",
       "source": "微博",
-      "heat": "1156990",
-      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4",
+      "heat": "900343",
+      "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E5%A7%86499%E5%85%83%E7%BE%8A%E6%AF%9B%E5%A4%A7%E8%A1%A3%E8%A2%AB%E6%8A%A2%E6%96%AD%E8%B4%A7",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 1
       }
     },
     {
       "rank": 2,
-      "title": "黄斌疑用公司4亿买ETF亏1亿",
+      "title": "C罗呼吁各国领袖停止战争",
       "source": "微博",
-      "heat": "960426",
-      "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E6%96%8C%E7%96%91%E7%94%A8%E5%85%AC%E5%8F%B84%E4%BA%BF%E4%B9%B0ETF%E4%BA%8F1%E4%BA%BF",
+      "heat": "640378",
+      "url": "https://s.weibo.com/weibo?q=C%E7%BD%97%E5%91%BC%E5%90%81%E5%90%84%E5%9B%BD%E9%A2%86%E8%A2%96%E5%81%9C%E6%AD%A2%E6%88%98%E4%BA%89",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 2
       }
     },
     {
       "rank": 3,
-      "title": "提升全民科学素质实施方案来了",
+      "title": "我国黑土地体检指标不断转优",
       "source": "微博",
-      "heat": "939523",
-      "url": "https://s.weibo.com/weibo?q=%E6%8F%90%E5%8D%87%E5%85%A8%E6%B0%91%E7%A7%91%E5%AD%A6%E7%B4%A0%E8%B4%A8%E5%AE%9E%E6%96%BD%E6%96%B9%E6%A1%88%E6%9D%A5%E4%BA%86",
+      "heat": "530797",
+      "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E9%BB%91%E5%9C%9F%E5%9C%B0%E4%BD%93%E6%A3%80%E6%8C%87%E6%A0%87%E4%B8%8D%E6%96%AD%E8%BD%AC%E4%BC%98",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 3
       }
     },
     {
       "rank": 4,
-      "title": "这一年路上的安稳守护",
+      "title": "刘浩存终于要演古装剧了吗",
       "source": "微博",
-      "heat": "935930",
-      "url": "https://s.weibo.com/weibo?q=%E8%BF%99%E4%B8%80%E5%B9%B4%E8%B7%AF%E4%B8%8A%E7%9A%84%E5%AE%89%E7%A8%B3%E5%AE%88%E6%8A%A4",
+      "heat": "355528",
+      "url": "https://s.weibo.com/weibo?q=%E5%88%98%E6%B5%A9%E5%AD%98%E7%BB%88%E4%BA%8E%E8%A6%81%E6%BC%94%E5%8F%A4%E8%A3%85%E5%89%A7%E4%BA%86%E5%90%97",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 4
       }
     },
     {
       "rank": 5,
-      "title": "宋雨琦竟然和关晓彤看起来差不多高",
+      "title": "美国打击古巴",
       "source": "微博",
-      "heat": "925150",
-      "url": "https://s.weibo.com/weibo?q=%E5%AE%8B%E9%9B%A8%E7%90%A6%E7%AB%9F%E7%84%B6%E5%92%8C%E5%85%B3%E6%99%93%E5%BD%A4%E7%9C%8B%E8%B5%B7%E6%9D%A5%E5%B7%AE%E4%B8%8D%E5%A4%9A%E9%AB%98",
-      "prev": null,
-      "delta": 0,
-      "isNew": true,
+      "heat": "210183",
+      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4",
+      "prev": 1,
+      "delta": -4,
+      "isNew": false,
       "track": {
         "first": "2026-12-28 13:52",
-        "hits": 1,
-        "best": 5
+        "hits": 3,
+        "best": 1
       }
     },
     {
       "rank": 6,
-      "title": "曝后会友期2原班人马",
+      "title": "33天霸培养了青稚两年多三年不亏",
       "source": "微博",
-      "heat": "836542",
-      "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F2%E5%8E%9F%E7%8F%AD%E4%BA%BA%E9%A9%AC",
+      "heat": "208800",
+      "url": "https://s.weibo.com/weibo?q=33%E5%A4%A9%E9%9C%B8%E5%9F%B9%E5%85%BB%E4%BA%86%E9%9D%92%E7%A8%9A%E4%B8%A4%E5%B9%B4%E5%A4%9A%E4%B8%89%E5%B9%B4%E4%B8%8D%E4%BA%8F",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 6
       }
     },
     {
       "rank": 7,
-      "title": "特朗普把台湾放进括号里",
+      "title": "睡硬板床可以护腰是误区",
       "source": "微博",
-      "heat": "415668",
-      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%8A%E5%8F%B0%E6%B9%BE%E6%94%BE%E8%BF%9B%E6%8B%AC%E5%8F%B7%E9%87%8C",
+      "heat": "208309",
+      "url": "https://s.weibo.com/weibo?q=%E7%9D%A1%E7%A1%AC%E6%9D%BF%E5%BA%8A%E5%8F%AF%E4%BB%A5%E6%8A%A4%E8%85%B0%E6%98%AF%E8%AF%AF%E5%8C%BA",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 7
       }
     },
     {
       "rank": 8,
-      "title": "用瞩目来回顾2026年KPL高光",
+      "title": "油车降多少你才会弃电选油",
       "source": "微博",
-      "heat": "404047",
-      "url": "https://s.weibo.com/weibo?q=%E7%94%A8%E7%9E%A9%E7%9B%AE%E6%9D%A5%E5%9B%9E%E9%A1%BE2026%E5%B9%B4KPL%E9%AB%98%E5%85%89",
+      "heat": "198971",
+      "url": "https://s.weibo.com/weibo?q=%E6%B2%B9%E8%BD%A6%E9%99%8D%E5%A4%9A%E5%B0%91%E4%BD%A0%E6%89%8D%E4%BC%9A%E5%BC%83%E7%94%B5%E9%80%89%E6%B2%B9",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 8
       }
     },
     {
       "rank": 9,
-      "title": "飞雪马萌纯稚同台彩排跨年晚会",
+      "title": "古巴与美国断交",
       "source": "微博",
-      "heat": "394146",
-      "url": "https://s.weibo.com/weibo?q=%E9%A3%9E%E9%9B%AA%E9%A9%AC%E8%90%8C%E7%BA%AF%E7%A8%9A%E5%90%8C%E5%8F%B0%E5%BD%A9%E6%8E%92%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A",
+      "heat": "144770",
+      "url": "https://s.weibo.com/weibo?q=%E5%8F%A4%E5%B7%B4%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 9
       }
     },
     {
       "rank": 10,
-      "title": "古巴宣布将予以军事回应",
+      "title": "C罗获环足奖最伟大特别奖",
       "source": "微博",
-      "heat": "368242",
-      "url": "https://s.weibo.com/weibo?q=%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E5%B0%86%E4%BA%88%E4%BB%A5%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94",
+      "heat": "123019",
+      "url": "https://s.weibo.com/weibo?q=C%E7%BD%97%E8%8E%B7%E7%8E%AF%E8%B6%B3%E5%A5%96%E6%9C%80%E4%BC%9F%E5%A4%A7%E7%89%B9%E5%88%AB%E5%A5%96",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 10
       }
     },
     {
       "rank": 11,
-      "title": "青稚rap",
+      "title": "复仇者联盟5",
       "source": "微博",
-      "heat": "328023",
-      "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9Arap",
+      "heat": "122931",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 11
       }
     },
     {
       "rank": 12,
-      "title": "美顺与长生",
+      "title": "李飞 马东",
       "source": "微博",
-      "heat": "288399",
-      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F",
+      "heat": "122678",
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E9%A3%9E%20%E9%A9%AC%E4%B8%9C",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 12
       }
     },
     {
       "rank": 13,
-      "title": "文王美颜掉了",
+      "title": "围堵女教师涉事学生停课家长道歉",
       "source": "微博",
-      "heat": "286786",
-      "url": "https://s.weibo.com/weibo?q=%E6%96%87%E7%8E%8B%E7%BE%8E%E9%A2%9C%E6%8E%89%E4%BA%86",
+      "heat": "122149",
+      "url": "https://s.weibo.com/weibo?q=%E5%9B%B4%E5%A0%B5%E5%A5%B3%E6%95%99%E5%B8%88%E6%B6%89%E4%BA%8B%E5%AD%A6%E7%94%9F%E5%81%9C%E8%AF%BE%E5%AE%B6%E9%95%BF%E9%81%93%E6%AD%89",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 13
       }
     },
     {
       "rank": 14,
-      "title": "字节86名员工被辞退",
+      "title": "日本一女议员穿内衣拍照引争议",
       "source": "微博",
-      "heat": "284737",
-      "url": "https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%8286%E5%90%8D%E5%91%98%E5%B7%A5%E8%A2%AB%E8%BE%9E%E9%80%80",
+      "heat": "121916",
+      "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E4%B8%80%E5%A5%B3%E8%AE%AE%E5%91%98%E7%A9%BF%E5%86%85%E8%A1%A3%E6%8B%8D%E7%85%A7%E5%BC%95%E4%BA%89%E8%AE%AE",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 14
       }
     },
     {
       "rank": 15,
-      "title": "哈利波特",
+      "title": "美国对古巴敌对政策根源",
       "source": "微博",
-      "heat": "283610",
-      "url": "https://s.weibo.com/weibo?q=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9",
+      "heat": "121600",
+      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%95%8C%E5%AF%B9%E6%94%BF%E7%AD%96%E6%A0%B9%E6%BA%90",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 15
       }
     },
     {
       "rank": 1,
-      "title": "中方强烈谴责美对古巴动武",
+      "title": "美国看上了古巴什么",
       "source": "头条",
-      "heat": "36027607",
-      "url": "https://www.toutiao.com/trending/7722408732537343529/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722408732537343529%22%2C%22hot_board_impr_id%22%3A%22202612282152372A12C7DA9A30E2E05F5B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%AD%A6%22%7D&rank=&style_id=40132&topic_id=7722408732537343529",
+      "heat": "55357705",
+      "url": "https://www.toutiao.com/trending/7724496900149218854/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724496900149218854%22%2C%22hot_board_impr_id%22%3A%2220261229073740A18129E98F3B801DC42D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%9B%BD%E7%9C%8B%E4%B8%8A%E4%BA%86%E5%8F%A4%E5%B7%B4%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7724496900149218854",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 1
       }
@@ -252,14 +252,14 @@
       "rank": 2,
       "title": "中方回应特朗普称台湾为中国一部分",
       "source": "头条",
-      "heat": "32599127",
-      "url": "https://www.toutiao.com/trending/7723946394256261174/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723946394256261174%22%2C%22hot_board_impr_id%22%3A%22202612282152372A12C7DA9A30E2E05F5B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%8F%B0%E6%B9%BE%E4%B8%BA%E4%B8%AD%E5%9B%BD%E4%B8%80%E9%83%A8%E5%88%86%22%7D&rank=&style_id=40132&topic_id=7723946394256261174",
-      "prev": null,
+      "heat": "50089723",
+      "url": "https://www.toutiao.com/trending/7723946394256261174/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723946394256261174%22%2C%22hot_board_impr_id%22%3A%2220261229073740A18129E98F3B801DC42D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%8F%B0%E6%B9%BE%E4%B8%BA%E4%B8%AD%E5%9B%BD%E4%B8%80%E9%83%A8%E5%88%86%22%7D&rank=&style_id=40132&topic_id=7723946394256261174",
+      "prev": 2,
       "delta": 0,
-      "isNew": true,
+      "isNew": false,
       "track": {
         "first": "2026-12-28 13:52",
-        "hits": 1,
+        "hits": 3,
         "best": 2
       }
     },
@@ -267,420 +267,420 @@
       "rank": 3,
       "title": "提升全民科学素质实施方案来了",
       "source": "头条",
-      "heat": "29496910",
+      "heat": "45323055",
       "url": "https://www.toutiao.com/article/7724277587232555561",
-      "prev": null,
+      "prev": 3,
       "delta": 0,
-      "isNew": true,
+      "isNew": false,
       "track": {
         "first": "2026-12-28 13:52",
-        "hits": 2,
+        "hits": 3,
         "best": 3
       }
     },
     {
       "rank": 4,
-      "title": "古巴：将对美国予以军事回应",
+      "title": "古巴国家主席：美企图消灭古巴人民",
       "source": "头条",
-      "heat": "26689908",
-      "url": "https://www.toutiao.com/trending/7724317581431016986/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724317581431016986%22%2C%22hot_board_impr_id%22%3A%22202612282152372A12C7DA9A30E2E05F5B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%A4%E5%B7%B4%EF%BC%9A%E5%B0%86%E5%AF%B9%E7%BE%8E%E5%9B%BD%E4%BA%88%E4%BB%A5%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94%22%7D&rank=&style_id=40132&topic_id=7724317581431016986",
+      "heat": "41009996",
+      "url": "https://www.toutiao.com/trending/7724492416727649855/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724492416727649855%22%2C%22hot_board_impr_id%22%3A%2220261229073740A18129E98F3B801DC42D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%EF%BC%9A%E7%BE%8E%E4%BC%81%E5%9B%BE%E6%B6%88%E7%81%AD%E5%8F%A4%E5%B7%B4%E4%BA%BA%E6%B0%91%22%7D&rank=&style_id=40132&topic_id=7724492416727649855",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 4
       }
     },
     {
       "rank": 5,
-      "title": "A股尾盘又爆天量",
+      "title": "DeepSeek研究员：明年AI将强到无法想象",
       "source": "头条",
-      "heat": "24150027",
-      "url": "https://www.toutiao.com/trending/7724243805273145866/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724243805273145866%22%2C%22hot_board_impr_id%22%3A%22202612282152372A12C7DA9A30E2E05F5B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22A%E8%82%A1%E5%B0%BE%E7%9B%98%E5%8F%88%E7%88%86%E5%A4%A9%E9%87%8F%22%7D&rank=&style_id=40132&topic_id=7724243805273145866",
+      "heat": "37107379",
+      "url": "https://www.toutiao.com/trending/7724325123490057770/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724325123490057770%22%2C%22hot_board_impr_id%22%3A%2220261229073740A18129E98F3B801DC42D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22DeepSeek%E7%A0%94%E7%A9%B6%E5%91%98%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%BC%BA%E5%88%B0%E6%97%A0%E6%B3%95%E6%83%B3%E8%B1%A1%22%7D&rank=&style_id=40132&topic_id=7724325123490057770",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 5
       }
     },
     {
       "rank": 6,
-      "title": "伊朗谴责美国侵略古巴",
+      "title": "英媒：古巴的最优选择是拖时间",
       "source": "头条",
-      "heat": "21851848",
-      "url": "https://www.toutiao.com/trending/7723992678073090075/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723992678073090075%22%2C%22hot_board_impr_id%22%3A%22202612282152372A12C7DA9A30E2E05F5B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BC%8A%E6%9C%97%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E4%BE%B5%E7%95%A5%E5%8F%A4%E5%B7%B4%22%7D&rank=&style_id=40132&topic_id=7723992678073090075",
+      "heat": "33576145",
+      "url": "https://www.toutiao.com/trending/7724492661540785690/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724492661540785690%22%2C%22hot_board_impr_id%22%3A%2220261229073740A18129E98F3B801DC42D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B1%E5%AA%92%EF%BC%9A%E5%8F%A4%E5%B7%B4%E7%9A%84%E6%9C%80%E4%BC%98%E9%80%89%E6%8B%A9%E6%98%AF%E6%8B%96%E6%97%B6%E9%97%B4%22%7D&rank=&style_id=40132&topic_id=7724492661540785690",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 6
       }
     },
     {
       "rank": 7,
-      "title": "美国为何偏偏挑古巴下手",
+      "title": "古巴宣布与美国断交",
       "source": "头条",
-      "heat": "19772370",
-      "url": "https://www.toutiao.com/trending/7724338938193645092/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724338938193645092%22%2C%22hot_board_impr_id%22%3A%22202612282152372A12C7DA9A30E2E05F5B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E5%81%8F%E5%81%8F%E6%8C%91%E5%8F%A4%E5%B7%B4%E4%B8%8B%E6%89%8B%22%7D&rank=&style_id=40132&topic_id=7724338938193645092",
+      "heat": "30380952",
+      "url": "https://www.toutiao.com/trending/7724355036360314406/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724355036360314406%22%2C%22hot_board_impr_id%22%3A%2220261229073740A18129E98F3B801DC42D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4%22%7D&rank=&style_id=40132&topic_id=7724355036360314406",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 7
       }
     },
     {
       "rank": 8,
-      "title": "金价大跌16%为何金店价格还坚挺",
+      "title": "蒙古国白灾为何逼得黄羊跨国逃命",
       "source": "头条",
-      "heat": "17890780",
-      "url": "https://www.toutiao.com/trending/7724329962466971171/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724329962466971171%22%2C%22hot_board_impr_id%22%3A%22202612282152372A12C7DA9A30E2E05F5B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%91%E4%BB%B7%E5%A4%A7%E8%B7%8C16%25%E4%B8%BA%E4%BD%95%E9%87%91%E5%BA%97%E4%BB%B7%E6%A0%BC%E8%BF%98%E5%9D%9A%E6%8C%BA%22%7D&rank=&style_id=40132&topic_id=7724329962466971171",
+      "heat": "27489822",
+      "url": "https://www.toutiao.com/trending/7724366552736206365/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724366552736206365%22%2C%22hot_board_impr_id%22%3A%2220261229073740A18129E98F3B801DC42D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%92%99%E5%8F%A4%E5%9B%BD%E7%99%BD%E7%81%BE%E4%B8%BA%E4%BD%95%E9%80%BC%E5%BE%97%E9%BB%84%E7%BE%8A%E8%B7%A8%E5%9B%BD%E9%80%83%E5%91%BD%22%7D&rank=&style_id=40132&topic_id=7724366552736206365",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 8
       }
     },
     {
       "rank": 9,
-      "title": "媒体：演员终将回归普通职业",
+      "title": "美股三大指数集体收跌 英伟达微涨",
       "source": "头条",
-      "heat": "16188247",
-      "url": "https://www.toutiao.com/trending/7724219827699614217/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724219827699614217%22%2C%22hot_board_impr_id%22%3A%22202612282152372A12C7DA9A30E2E05F5B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AA%92%E4%BD%93%EF%BC%9A%E6%BC%94%E5%91%98%E7%BB%88%E5%B0%86%E5%9B%9E%E5%BD%92%E6%99%AE%E9%80%9A%E8%81%8C%E4%B8%9A%22%7D&rank=&style_id=40132&topic_id=7724219827699614217",
+      "heat": "24873820",
+      "url": "https://www.toutiao.com/trending/7724494257393765929/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724494257393765929%22%2C%22hot_board_impr_id%22%3A%2220261229073740A18129E98F3B801DC42D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E8%82%A1%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B0%E9%9B%86%E4%BD%93%E6%94%B6%E8%B7%8C+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%BE%AE%E6%B6%A8%22%7D&rank=&style_id=40132&topic_id=7724494257393765929",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 9
       }
     },
     {
       "rank": 10,
-      "title": "古巴武装力量处于全面战备状态",
+      "title": "中方强烈谴责美对古巴动武",
       "source": "头条",
-      "heat": "14647732",
-      "url": "https://www.toutiao.com/trending/7724317057315130906/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724317057315130906%22%2C%22hot_board_impr_id%22%3A%22202612282152372A12C7DA9A30E2E05F5B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%A4%E5%B7%B4%E6%AD%A6%E8%A3%85%E5%8A%9B%E9%87%8F%E5%A4%84%E4%BA%8E%E5%85%A8%E9%9D%A2%E6%88%98%E5%A4%87%E7%8A%B6%E6%80%81%22%7D&rank=&style_id=40132&topic_id=7724317057315130906",
-      "prev": null,
-      "delta": 0,
-      "isNew": true,
+      "heat": "22506763",
+      "url": "https://www.toutiao.com/trending/7722408732537343529/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722408732537343529%22%2C%22hot_board_impr_id%22%3A%2220261229073740A18129E98F3B801DC42D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%AD%A6%22%7D&rank=&style_id=40132&topic_id=7722408732537343529",
+      "prev": 1,
+      "delta": -9,
+      "isNew": false,
       "track": {
         "first": "2026-12-28 13:52",
-        "hits": 1,
-        "best": 10
+        "hits": 2,
+        "best": 1
       }
     },
     {
       "rank": 11,
       "title": "“四川泸县地震致2死”不实",
       "source": "头条",
-      "heat": "13253816",
-      "url": "https://www.toutiao.com/trending/7722653686832549412/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722653686832549412%22%2C%22hot_board_impr_id%22%3A%22202612282152372A12C7DA9A30E2E05F5B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%8E%BF%E5%9C%B0%E9%9C%87%E8%87%B42%E6%AD%BB%E2%80%9D%E4%B8%8D%E5%AE%9E%22%7D&rank=&style_id=40132&topic_id=7722653686832549412",
-      "prev": null,
+      "heat": "20364961",
+      "url": "https://www.toutiao.com/trending/7722653686832549412/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722653686832549412%22%2C%22hot_board_impr_id%22%3A%2220261229073740A18129E98F3B801DC42D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%8E%BF%E5%9C%B0%E9%9C%87%E8%87%B42%E6%AD%BB%E2%80%9D%E4%B8%8D%E5%AE%9E%22%7D&rank=&style_id=40132&topic_id=7722653686832549412",
+      "prev": 11,
       "delta": 0,
-      "isNew": true,
+      "isNew": false,
       "track": {
         "first": "2026-12-28 13:52",
-        "hits": 1,
+        "hits": 3,
         "best": 11
       }
     },
     {
       "rank": 12,
-      "title": "演员袁某某涉税违约纠纷案维持原判",
+      "title": "海南省长：必须查清谁在通风报信",
       "source": "头条",
-      "heat": "11992548",
-      "url": "https://www.toutiao.com/trending/7724268908416712767/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724268908416712767%22%2C%22hot_board_impr_id%22%3A%22202612282152372A12C7DA9A30E2E05F5B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%BC%94%E5%91%98%E8%A2%81%E6%9F%90%E6%9F%90%E6%B6%89%E7%A8%8E%E8%BF%9D%E7%BA%A6%E7%BA%A0%E7%BA%B7%E6%A1%88%E7%BB%B4%E6%8C%81%E5%8E%9F%E5%88%A4%22%7D&rank=&style_id=40132&topic_id=7724268908416712767",
+      "heat": "18426979",
+      "url": "https://www.toutiao.com/trending/7724143429021601307/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724143429021601307%22%2C%22hot_board_impr_id%22%3A%2220261229073740A18129E98F3B801DC42D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B5%B7%E5%8D%97%E7%9C%81%E9%95%BF%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%9F%A5%E6%B8%85%E8%B0%81%E5%9C%A8%E9%80%9A%E9%A3%8E%E6%8A%A5%E4%BF%A1%22%7D&rank=&style_id=40132&topic_id=7724143429021601307",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
-        "hits": 1,
-        "best": 12
+        "first": "2026-12-28 04:37",
+        "hits": 2,
+        "best": 5
       }
     },
     {
       "rank": 13,
-      "title": "美国对古巴开打 黄金白银为何不涨",
+      "title": "特朗普就美打击古巴发表讲话",
       "source": "头条",
-      "heat": "10851306",
-      "url": "https://www.toutiao.com/trending/7724322952853851667/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724322952853851667%22%2C%22hot_board_impr_id%22%3A%22202612282152372A12C7DA9A30E2E05F5B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%BC%80%E6%89%93+%E9%BB%84%E9%87%91%E7%99%BD%E9%93%B6%E4%B8%BA%E4%BD%95%E4%B8%8D%E6%B6%A8%22%7D&rank=&style_id=40132&topic_id=7724322952853851667",
+      "heat": "16673420",
+      "url": "https://www.toutiao.com/trending/7724497285366681131/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724497285366681131%22%2C%22hot_board_impr_id%22%3A%2220261229073740A18129E98F3B801DC42D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%B1%E7%BE%8E%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%E5%8F%91%E8%A1%A8%E8%AE%B2%E8%AF%9D%22%7D&rank=&style_id=40132&topic_id=7724497285366681131",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 13
       }
     },
     {
       "rank": 14,
-      "title": "比亚迪投地平线7.8亿有哪些考量",
+      "title": "章子怡回应增肥变胖",
       "source": "头条",
-      "heat": "9818668",
-      "url": "https://www.toutiao.com/trending/7724306771061247542/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724306771061247542%22%2C%22hot_board_impr_id%22%3A%22202612282152372A12C7DA9A30E2E05F5B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AF%94%E4%BA%9A%E8%BF%AA%E6%8A%95%E5%9C%B0%E5%B9%B3%E7%BA%BF7.8%E4%BA%BF%E6%9C%89%E5%93%AA%E4%BA%9B%E8%80%83%E9%87%8F%22%7D&rank=&style_id=40132&topic_id=7724306771061247542",
-      "prev": null,
-      "delta": 0,
-      "isNew": true,
+      "heat": "15086734",
+      "url": "https://www.toutiao.com/trending/7724272825448776201/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724272825448776201%22%2C%22hot_board_impr_id%22%3A%2220261229073740A18129E98F3B801DC42D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%AB%A0%E5%AD%90%E6%80%A1%E5%9B%9E%E5%BA%94%E5%A2%9E%E8%82%A5%E5%8F%98%E8%83%96%22%7D&rank=&style_id=40132&topic_id=7724272825448776201",
+      "prev": 15,
+      "delta": 1,
+      "isNew": false,
       "track": {
         "first": "2026-12-28 13:52",
-        "hits": 1,
-        "best": 14
+        "hits": 3,
+        "best": 8
       }
     },
     {
       "rank": 15,
-      "title": "章子怡回应增肥变胖",
+      "title": "山姆499元羊毛大衣被抢断货",
       "source": "头条",
-      "heat": "8884298",
-      "url": "https://www.toutiao.com/trending/7724272825448776201/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724272825448776201%22%2C%22hot_board_impr_id%22%3A%22202612282152372A12C7DA9A30E2E05F5B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%AB%A0%E5%AD%90%E6%80%A1%E5%9B%9E%E5%BA%94%E5%A2%9E%E8%82%A5%E5%8F%98%E8%83%96%22%7D&rank=&style_id=40132&topic_id=7724272825448776201",
+      "heat": "13651042",
+      "url": "https://www.toutiao.com/trending/7723904764207956530/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723904764207956530%22%2C%22hot_board_impr_id%22%3A%2220261229073740A18129E98F3B801DC42D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B1%B1%E5%A7%86499%E5%85%83%E7%BE%8A%E6%AF%9B%E5%A4%A7%E8%A1%A3%E8%A2%AB%E6%8A%A2%E6%96%AD%E8%B4%A7%22%7D&rank=&style_id=40132&topic_id=7723904764207956530",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
-        "hits": 1,
-        "best": 15
+        "first": "2026-12-28 23:37",
+        "hits": 2,
+        "best": 1
       }
     },
     {
       "rank": 1,
-      "title": "《医闹失败》",
+      "title": "Молчание",
       "source": "B站",
-      "heat": "725670",
-      "url": "https://www.bilibili.com/video/BV1Fs2WzTEqC",
+      "heat": "199869",
+      "url": "https://www.bilibili.com/video/BV16J1fzYEg1",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 1
       }
     },
     {
       "rank": 2,
-      "title": "高市早苗这下玩大了",
+      "title": "利维坦：一场跨越十四年的深海重逢",
       "source": "B站",
-      "heat": "1051495",
-      "url": "https://www.bilibili.com/video/BV17B2jz5EYC",
+      "heat": "638868",
+      "url": "https://www.bilibili.com/video/BV1vr25zeEBR",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 2
       }
     },
     {
       "rank": 3,
-      "title": "复联5这么拍！影院炸了我都夸它响！",
+      "title": "番外篇：Lucius",
       "source": "B站",
-      "heat": "3274660",
-      "url": "https://www.bilibili.com/video/BV1qo2LzGE4X",
-      "prev": 2,
-      "delta": -1,
-      "isNew": false,
+      "heat": "532830",
+      "url": "https://www.bilibili.com/video/BV1B11ZzoErR",
+      "prev": null,
+      "delta": 0,
+      "isNew": true,
       "track": {
-        "first": "2026-12-27 19:24",
-        "hits": 4,
-        "best": 1
+        "first": "2026-12-28 23:37",
+        "hits": 1,
+        "best": 3
       }
     },
     {
       "rank": 4,
-      "title": "走到哪吃到哪，今天来尝尝价值六七万的蓝鳍金枪鱼，口感怎么样～",
+      "title": "【你尽管转生，真人】",
       "source": "B站",
-      "heat": "1322465",
-      "url": "https://www.bilibili.com/video/BV1512jzzEEQ",
-      "prev": 11,
-      "delta": 7,
-      "isNew": false,
+      "heat": "661021",
+      "url": "https://www.bilibili.com/video/BV1L22Ez2E56",
+      "prev": null,
+      "delta": 0,
+      "isNew": true,
       "track": {
-        "first": "2026-12-28 04:37",
-        "hits": 2,
+        "first": "2026-12-28 23:37",
+        "hits": 1,
         "best": 4
       }
     },
     {
       "rank": 5,
-      "title": "灭霸，你无法回去，也没人会再叫你扎啤",
+      "title": "《忆》记忆是什么？",
       "source": "B站",
-      "heat": "308850",
-      "url": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
+      "heat": "172198",
+      "url": "https://www.bilibili.com/video/BV14T2JzAEbY",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 5
       }
     },
     {
       "rank": 6,
-      "title": "取代人类后，AI发明了高级AI，普通AI怎么办？",
+      "title": "给你无限枚游戏币，你能把这台推币机推空吗？【B站AI创造公开赛】",
       "source": "B站",
-      "heat": "363011",
-      "url": "https://www.bilibili.com/video/BV1ab2LzaEat",
+      "heat": "279814",
+      "url": "https://www.bilibili.com/video/BV18G2jzwEEb",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 6
       }
     },
     {
       "rank": 7,
-      "title": "鱼换万物。弄哥烧烤",
+      "title": "‘人 类 统 一 不 爽 行 为’",
       "source": "B站",
-      "heat": "267788",
-      "url": "https://www.bilibili.com/video/BV1yt2EzfE9r",
+      "heat": "304325",
+      "url": "https://www.bilibili.com/video/BV1F61ZzcEMd",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 7
       }
     },
     {
       "rank": 8,
-      "title": "贝利亚奥特曼：第一集",
+      "title": "【Everywhere We Go】|【“过年の小曲”】",
       "source": "B站",
-      "heat": "1473218",
-      "url": "https://www.bilibili.com/video/BV1ct25z5Eo2",
-      "prev": 3,
-      "delta": -5,
-      "isNew": false,
-      "track": {
-        "first": "2026-12-27 23:27",
-        "hits": 3,
-        "best": 3
-      }
-    },
-    {
-      "rank": 9,
-      "title": "这段前奏,能让多少人在同一秒开口?《爱爱爱》20周年纪念视频丨HOPICO",
-      "source": "B站",
-      "heat": "100675",
-      "url": "https://www.bilibili.com/video/BV1zs1fzFEyT",
+      "heat": "846734",
+      "url": "https://www.bilibili.com/video/BV18BUrzMEj8",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
-        "best": 9
+        "best": 8
+      }
+    },
+    {
+      "rank": 9,
+      "title": "灭霸，你无法回去，也没人会再叫你扎啤",
+      "source": "B站",
+      "heat": "529818",
+      "url": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
+      "prev": 5,
+      "delta": -4,
+      "isNew": false,
+      "track": {
+        "first": "2026-12-28 13:52",
+        "hits": 2,
+        "best": 5
       }
     },
     {
       "rank": 10,
       "title": "【剧情】良医 第六季（2022）01【弗莱迪·海默 / 菲奥娜·嘉伯曼】",
       "source": "B站",
-      "heat": "256069",
+      "heat": "269288",
       "url": "https://www.bilibili.com/video/BV18ZUkz5Eth",
-      "prev": null,
+      "prev": 10,
       "delta": 0,
-      "isNew": true,
+      "isNew": false,
       "track": {
         "first": "2026-12-28 13:52",
-        "hits": 1,
+        "hits": 2,
         "best": 10
       }
     },
     {
       "rank": 11,
-      "title": "《绝区零》卡芙卡角色展示 | 蛛丝码迹",
+      "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
       "source": "B站",
-      "heat": "848434",
-      "url": "https://www.bilibili.com/video/BV15gSjz5Eh5",
-      "prev": null,
-      "delta": 0,
-      "isNew": true,
+      "heat": "668905",
+      "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+      "prev": 12,
+      "delta": 1,
+      "isNew": false,
       "track": {
         "first": "2026-12-28 13:52",
-        "hits": 1,
+        "hits": 2,
         "best": 11
       }
     },
     {
       "rank": 12,
-      "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+      "title": "“区”",
       "source": "B站",
-      "heat": "418836",
-      "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+      "heat": "545013",
+      "url": "https://www.bilibili.com/video/BV1sq2pzuEBR",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 12
       }
     },
     {
       "rank": 13,
-      "title": "10元到1000元！在中国到底能吃什么样自助餐？",
+      "title": "这段前奏,能让多少人在同一秒开口?《爱爱爱》20周年纪念视频丨HOPICO",
       "source": "B站",
-      "heat": "4743528",
-      "url": "https://www.bilibili.com/video/BV12jSYz5Eis",
-      "prev": null,
-      "delta": 0,
-      "isNew": true,
+      "heat": "268778",
+      "url": "https://www.bilibili.com/video/BV1zs1fzFEyT",
+      "prev": 9,
+      "delta": -4,
+      "isNew": false,
       "track": {
         "first": "2026-12-28 13:52",
-        "hits": 1,
-        "best": 13
+        "hits": 2,
+        "best": 9
       }
     },
     {
       "rank": 14,
-      "title": "隋坡的年度top10？！",
+      "title": "《医闹失败》",
       "source": "B站",
-      "heat": "479370",
-      "url": "https://www.bilibili.com/video/BV1eT2EzVEDT",
-      "prev": 6,
-      "delta": -8,
+      "heat": "1437071",
+      "url": "https://www.bilibili.com/video/BV1Fs2WzTEqC",
+      "prev": 1,
+      "delta": -13,
       "isNew": false,
       "track": {
-        "first": "2026-12-28 04:37",
+        "first": "2026-12-28 13:52",
         "hits": 2,
-        "best": 6
+        "best": 1
       }
     },
     {
       "rank": 15,
-      "title": "一口气了解2026全球经济",
+      "title": "隋坡的年度top10？！",
       "source": "B站",
-      "heat": "1073154",
-      "url": "https://www.bilibili.com/video/BV1ay2Gz9Eb3",
-      "prev": 9,
-      "delta": -6,
+      "heat": "641551",
+      "url": "https://www.bilibili.com/video/BV1eT2EzVEDT",
+      "prev": 14,
+      "delta": -1,
       "isNew": false,
       "track": {
-        "first": "2026-12-27 14:11",
-        "hits": 5,
-        "best": 8
+        "first": "2026-12-28 04:37",
+        "hits": 3,
+        "best": 6
       }
     },
     {
@@ -689,24 +689,9 @@
       "source": "百度",
       "heat": "",
       "url": "https://m.baidu.com/s?word=%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%90%8C%E8%A1%8C+%E5%B0%B1%E6%98%AF%E4%B8%8E%E6%9C%AA%E6%9D%A5%E5%90%8C%E8%A1%8C&sa=fyb_news",
-      "prev": null,
+      "prev": 1,
       "delta": 0,
-      "isNew": true,
-      "track": {
-        "first": "2026-12-28 13:52",
-        "hits": 1,
-        "best": 1
-      }
-    },
-    {
-      "rank": 2,
-      "title": "美国打击古巴",
-      "source": "百度",
-      "heat": "",
-      "url": "https://m.baidu.com/s?word=%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4&sa=fyb_news",
-      "prev": null,
-      "delta": 0,
-      "isNew": true,
+      "isNew": false,
       "track": {
         "first": "2026-12-28 13:52",
         "hits": 2,
@@ -714,17 +699,32 @@
       }
     },
     {
-      "rank": 3,
-      "title": "中方强烈谴责美国对古巴发动打击",
+      "rank": 2,
+      "title": "古巴通报美军袭击伤亡情况",
       "source": "百度",
       "heat": "",
-      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E6%89%93%E5%87%BB&sa=fyb_news",
+      "url": "https://m.baidu.com/s?word=%E5%8F%A4%E5%B7%B4%E9%80%9A%E6%8A%A5%E7%BE%8E%E5%86%9B%E8%A2%AD%E5%87%BB%E4%BC%A4%E4%BA%A1%E6%83%85%E5%86%B5&sa=fyb_news",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
+        "best": 2
+      }
+    },
+    {
+      "rank": 3,
+      "title": "古巴宣布与美国断交",
+      "source": "百度",
+      "heat": "",
+      "url": "https://m.baidu.com/s?word=%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4&sa=fyb_news",
+      "prev": null,
+      "delta": 0,
+      "isNew": true,
+      "track": {
+        "first": "2026-12-28 23:37",
+        "hits": 2,
         "best": 3
       }
     },
@@ -734,96 +734,66 @@
       "source": "百度",
       "heat": "",
       "url": "https://m.baidu.com/s?word=%E6%96%87%E6%97%85%E9%83%A8%E5%8F%91%E5%B8%83%E5%85%83%E6%97%A6%E6%98%A5%E8%8A%82%E5%81%87%E6%9C%9F%E5%87%BA%E6%B8%B8%E6%8F%90%E7%A4%BA&sa=fyb_news",
-      "prev": null,
+      "prev": 4,
       "delta": 0,
-      "isNew": true,
+      "isNew": false,
       "track": {
         "first": "2026-12-28 13:52",
-        "hits": 1,
+        "hits": 2,
         "best": 4
       }
     },
     {
       "rank": 5,
-      "title": "演员终将回归普通职业",
+      "title": "“这鞋子怎么看起来又冷又暖和”",
       "source": "百度",
       "heat": "",
-      "url": "https://m.baidu.com/s?word=%E6%BC%94%E5%91%98%E7%BB%88%E5%B0%86%E5%9B%9E%E5%BD%92%E6%99%AE%E9%80%9A%E8%81%8C%E4%B8%9A&sa=fyb_news",
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E8%BF%99%E9%9E%8B%E5%AD%90%E6%80%8E%E4%B9%88%E7%9C%8B%E8%B5%B7%E6%9D%A5%E5%8F%88%E5%86%B7%E5%8F%88%E6%9A%96%E5%92%8C%E2%80%9D&sa=fyb_news",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 5
       }
     },
     {
       "rank": 6,
-      "title": "特朗普把台湾放括号里 民进党吓跪了",
+      "title": "中央军委：坚决防止“带病当选”",
       "source": "百度",
       "heat": "",
-      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%8A%E5%8F%B0%E6%B9%BE%E6%94%BE%E6%8B%AC%E5%8F%B7%E9%87%8C+%E6%B0%91%E8%BF%9B%E5%85%9A%E5%90%93%E8%B7%AA%E4%BA%86&sa=fyb_news",
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%86%9B%E5%A7%94%EF%BC%9A%E5%9D%9A%E5%86%B3%E9%98%B2%E6%AD%A2%E2%80%9C%E5%B8%A6%E7%97%85%E5%BD%93%E9%80%89%E2%80%9D&sa=fyb_news",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 6
       }
     },
     {
       "rank": 7,
-      "title": "A股尾盘又爆天量",
+      "title": "2027年日历为何与2021年一模一样",
       "source": "百度",
       "heat": "",
-      "url": "https://m.baidu.com/s?word=A%E8%82%A1%E5%B0%BE%E7%9B%98%E5%8F%88%E7%88%86%E5%A4%A9%E9%87%8F&sa=fyb_news",
+      "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E4%B8%BA%E4%BD%95%E4%B8%8E2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7&sa=fyb_news",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
-        "hits": 2,
-        "best": 5
+        "first": "2026-12-28 23:37",
+        "hits": 1,
+        "best": 7
       }
     },
     {
       "rank": 8,
-      "title": "章子怡回应增肥变胖",
+      "title": "黄斌疑用公司4亿买ETF亏1亿",
       "source": "百度",
       "heat": "",
-      "url": "https://m.baidu.com/s?word=%E7%AB%A0%E5%AD%90%E6%80%A1%E5%9B%9E%E5%BA%94%E5%A2%9E%E8%82%A5%E5%8F%98%E8%83%96&sa=fyb_news",
-      "prev": null,
-      "delta": 0,
-      "isNew": true,
-      "track": {
-        "first": "2026-12-28 13:52",
-        "hits": 2,
-        "best": 8
-      }
-    },
-    {
-      "rank": 9,
-      "title": "《割猪草》将登上央视跨年舞台",
-      "source": "百度",
-      "heat": "",
-      "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%89%B2%E7%8C%AA%E8%8D%89%E3%80%8B%E5%B0%86%E7%99%BB%E4%B8%8A%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0&sa=fyb_news",
-      "prev": null,
-      "delta": 0,
-      "isNew": true,
-      "track": {
-        "first": "2026-12-28 13:52",
-        "hits": 1,
-        "best": 9
-      }
-    },
-    {
-      "rank": 10,
-      "title": "中方回应特朗普称台湾为中国一部分",
-      "source": "百度",
-      "heat": "",
-      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%8F%B0%E6%B9%BE%E4%B8%BA%E4%B8%AD%E5%9B%BD%E4%B8%80%E9%83%A8%E5%88%86&sa=fyb_news",
+      "url": "https://m.baidu.com/s?word=%E9%BB%84%E6%96%8C%E7%96%91%E7%94%A8%E5%85%AC%E5%8F%B84%E4%BA%BF%E4%B9%B0ETF%E4%BA%8F1%E4%BA%BF&sa=fyb_news",
       "prev": null,
       "delta": 0,
       "isNew": true,
@@ -834,16 +804,46 @@
       }
     },
     {
-      "rank": 11,
-      "title": "马克龙：美国违反国际法",
+      "rank": 9,
+      "title": "《割猪草》将登上央视跨年舞台",
       "source": "百度",
       "heat": "",
-      "url": "https://m.baidu.com/s?word=%E9%A9%AC%E5%85%8B%E9%BE%99%EF%BC%9A%E7%BE%8E%E5%9B%BD%E8%BF%9D%E5%8F%8D%E5%9B%BD%E9%99%85%E6%B3%95&sa=fyb_news",
+      "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%89%B2%E7%8C%AA%E8%8D%89%E3%80%8B%E5%B0%86%E7%99%BB%E4%B8%8A%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0&sa=fyb_news",
+      "prev": 9,
+      "delta": 0,
+      "isNew": false,
+      "track": {
+        "first": "2026-12-28 13:52",
+        "hits": 2,
+        "best": 9
+      }
+    },
+    {
+      "rank": 10,
+      "title": "应中俄要求 联合国安理会紧急开会",
+      "source": "百度",
+      "heat": "",
+      "url": "https://m.baidu.com/s?word=%E5%BA%94%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82+%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E7%B4%A7%E6%80%A5%E5%BC%80%E4%BC%9A&sa=fyb_news",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
+        "hits": 1,
+        "best": 10
+      }
+    },
+    {
+      "rank": 11,
+      "title": "中国公民遭枪击身亡 中使馆回应",
+      "source": "百度",
+      "heat": "",
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E9%81%AD%E6%9E%AA%E5%87%BB%E8%BA%AB%E4%BA%A1+%E4%B8%AD%E4%BD%BF%E9%A6%86%E5%9B%9E%E5%BA%94&sa=fyb_news",
+      "prev": null,
+      "delta": 0,
+      "isNew": true,
+      "track": {
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 11
       }
@@ -854,56 +854,56 @@
       "source": "百度",
       "heat": "",
       "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%8E%BF%E5%9C%B0%E9%9C%87%E8%87%B42%E6%AD%BB%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news",
-      "prev": null,
+      "prev": 12,
       "delta": 0,
-      "isNew": true,
+      "isNew": false,
       "track": {
         "first": "2026-12-28 13:52",
-        "hits": 2,
+        "hits": 4,
         "best": 11
       }
     },
     {
       "rank": 13,
-      "title": "古巴首都居民称“整座城市就像墓地”",
+      "title": "唐国强请来“十三爷” 老剧超长售后",
       "source": "百度",
       "heat": "",
-      "url": "https://m.baidu.com/s?word=%E5%8F%A4%E5%B7%B4%E9%A6%96%E9%83%BD%E5%B1%85%E6%B0%91%E7%A7%B0%E2%80%9C%E6%95%B4%E5%BA%A7%E5%9F%8E%E5%B8%82%E5%B0%B1%E5%83%8F%E5%A2%93%E5%9C%B0%E2%80%9D&sa=fyb_news",
+      "url": "https://m.baidu.com/s?word=%E5%94%90%E5%9B%BD%E5%BC%BA%E8%AF%B7%E6%9D%A5%E2%80%9C%E5%8D%81%E4%B8%89%E7%88%B7%E2%80%9D+%E8%80%81%E5%89%A7%E8%B6%85%E9%95%BF%E5%94%AE%E5%90%8E&sa=fyb_news",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 13
       }
     },
     {
       "rank": 14,
-      "title": "三问美国对古巴发动军事打击",
+      "title": "演员终将回归普通职业",
       "source": "百度",
       "heat": "",
-      "url": "https://m.baidu.com/s?word=%E4%B8%89%E9%97%AE%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB&sa=fyb_news",
-      "prev": null,
-      "delta": 0,
-      "isNew": true,
+      "url": "https://m.baidu.com/s?word=%E6%BC%94%E5%91%98%E7%BB%88%E5%B0%86%E5%9B%9E%E5%BD%92%E6%99%AE%E9%80%9A%E8%81%8C%E4%B8%9A&sa=fyb_news",
+      "prev": 5,
+      "delta": -9,
+      "isNew": false,
       "track": {
         "first": "2026-12-28 13:52",
-        "hits": 1,
-        "best": 14
+        "hits": 2,
+        "best": 5
       }
     },
     {
       "rank": 15,
-      "title": "女子被丈夫打晕扔下土崖致死案宣判",
+      "title": "特朗普称对古巴的打击“完全成功”",
       "source": "百度",
       "heat": "",
-      "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E8%A2%AB%E4%B8%88%E5%A4%AB%E6%89%93%E6%99%95%E6%89%94%E4%B8%8B%E5%9C%9F%E5%B4%96%E8%87%B4%E6%AD%BB%E6%A1%88%E5%AE%A3%E5%88%A4&sa=fyb_news",
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%B7%B4%E7%9A%84%E6%89%93%E5%87%BB%E2%80%9C%E5%AE%8C%E5%85%A8%E6%88%90%E5%8A%9F%E2%80%9D&sa=fyb_news",
       "prev": null,
       "delta": 0,
       "isNew": true,
       "track": {
-        "first": "2026-12-28 13:52",
+        "first": "2026-12-28 23:37",
         "hits": 1,
         "best": 15
       }
@@ -911,17 +911,17 @@
   ],
   "stats": {
     "total": 60,
-    "newCount": 55,
-    "upCount": 1,
-    "downCount": 4,
+    "newCount": 43,
+    "upCount": 2,
+    "downCount": 7,
     "sources": {
       "微博": 15,
       "头条": 15,
       "B站": 15,
       "百度": 15
     },
-    "crawls": 863,
+    "crawls": 864,
     "since": "2026-10-09 14:53",
-    "tracked": 333
+    "tracked": 293
   }
 }
